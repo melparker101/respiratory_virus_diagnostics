@@ -1,0 +1,8 @@
+name: kraken2
+channels:
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - kraken2
+  - bracken

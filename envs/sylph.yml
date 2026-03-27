@@ -1,0 +1,8 @@
+name: sylph
+channels:
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - sylph
+

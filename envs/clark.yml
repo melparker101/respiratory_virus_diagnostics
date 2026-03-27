@@ -1,0 +1,7 @@
+name: clark
+channels:
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - clark
