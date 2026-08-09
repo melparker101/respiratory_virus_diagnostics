@@ -1,0 +1,7 @@
+name: metaphlan
+channels:
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - metaphlan

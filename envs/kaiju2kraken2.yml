@@ -1,0 +1,8 @@
+name: kaiju2kraken
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=2.7
+  - gawk
+  - kaiju=1.5.0

@@ -1,0 +1,7 @@
+name: centrifuger
+channels:
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - centrifuger

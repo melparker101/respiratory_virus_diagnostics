@@ -1,0 +1,8 @@
+name: megan6
+channels:
+  - conda-forge
+  - defaults
+  - bioconda
+dependencies:
+  - diamond=2.2.4
+  - megan=6.25.10

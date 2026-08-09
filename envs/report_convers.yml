@@ -1,0 +1,12 @@
+name: biopython
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - ete3
+  - pandas
+  - pip
+  - pip:
+      - legacy-cgi
+
